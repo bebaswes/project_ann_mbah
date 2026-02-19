@@ -1,0 +1,10 @@
+# Framework Web Utama
+Flask
+
+# Pengolahan Data (Excel/CSV dan Normalisasi)
+pandas
+openpyxl
+numpy
+
+# Utilitas
+python-dotenv
